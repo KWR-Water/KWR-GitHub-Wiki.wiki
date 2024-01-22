@@ -18,7 +18,7 @@ cd GitProjects
 
 4. In the command prompt enter the command:
 
-`git clone https://github.com/KWR-Water/<Your repo>`
+`git clone https://github.com/KWR-Water/<Your repo>.git`
 
 where you paste the url you just copied in Step 3. This should create a folder just below GitProjects with the name of you project. This folder contains a .git subfolder only. 
 
