@@ -12,13 +12,13 @@ d:
 cd GitProjects
 ```
 
-3. In a browser navigate to GitHub and copy the url of your projects repository:
+3. In a browser navigate to GitHub and copy the url of your repository:
 
-![image.png](/.attachments/image-728a420d-71d1-48f9-b156-44865be0de45.png)
+![image](https://github.com/KWR-Water/KWR-GitHub-Wiki/assets/58938195/f5d1cc2a-2f65-418d-bbb2-773daf5ec67c)
 
 4. In the command prompt enter the command:
 
-`git clone https://KWRWater@dev.azure.com/KWRWater/<Your project>/_git/<Your project>`
+`git clone https://github.com/KWR-Water/<Your repo>`
 
 where you paste the url you just copied in Step 3. This should create a folder just below GitProjects with the name of you project. This folder contains a .git subfolder only. 
 
@@ -28,7 +28,7 @@ where you paste the url you just copied in Step 3. This should create a folder j
 
 
 ```
-cd <Your project> 
+cd <Your project folder> 
 git add .
 ```
  
@@ -43,9 +43,7 @@ where you can enter any comment between the quotes.
 
 `git push` 
 
-The code is now visible in GitHub under 'Repos' in your project. For example:
-
-![image.png](/.attachments/image-5b453272-40aa-4fd0-bd38-887c7a9a62aa.png)
+The code is now visible in GitHub under 'Repositories'. 
 
 If you want to make changes to your code, you make the changes locally in the subfolder of the GitProjects folder (using your favorite IDE). You can perform Step 6 to 8 to push new code to GitHub. **Give a clear comment in your commit**, so that others know what the changes were about. The complete history will be saved in GitHub and returning to or comparing with a previous version is possible. 
 
@@ -59,7 +57,8 @@ Although it looks like you have to pay for it, it is actually (still) free. The 
 2. Then commit your changes (add comment)
 3. And then push to any branch you want.
 
-![image.png](/.attachments/image-d9943245-2ee6-432a-9de1-fda0c32e4ece.png)
+![image](https://github.com/KWR-Water/KWR-GitHub-Wiki/assets/58938195/f4774dc6-c2f1-4648-8a33-a507e6c6e1ab)
+
 
 You can also compare branches and merge them with the main branch when the branch is stable and general enough for the main branch.
 
